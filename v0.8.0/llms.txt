@@ -1,0 +1,24 @@
+# Open Observability Results Standard
+
+> Bitol publishes open, machine-readable standards for data: the Open Data Contract Standard (ODCS), the Open Data Product Standard (ODPS), the Open Maturity Model Standard (OMMS) and the Open Observability Results Standard (OORS). Each standard is defined by a JSON Schema plus a specification.
+
+## Documentation
+
+- [Open Observability Results Standard (OORS)](./)
+- [Changelog: Open Observability Results Standard (OORS)](changelog/)
+- [Contributing: Open Observability Results Standard (OORS)](contributing/)
+- [Custom & Other Properties](custom-other-properties/)
+- [Fundamentals](fundamentals/)
+- [Home](home/)
+- [Results](results/)
+- [Run Lifecycle](run-lifecycle/)
+- [Tags](tags/)
+- [Examples](examples/)
+- [Full](examples/full/)
+- [Minimal](examples/minimal/)
+- [Progressive](examples/progressive/)
+- [Statuses](examples/statuses/)
+
+## Optional
+
+- [Sitemap](sitemap.xml)
